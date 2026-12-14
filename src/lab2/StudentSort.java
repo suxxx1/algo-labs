@@ -5,8 +5,6 @@ import java.util.List;
 public class StudentSort implements Sorting<Student> {
     @Override
     public void sort(List<Student> students) {
-        if (students == null || students.size() <= 1) return;
-
         int n = students.size();
 
         for (int i = 0; i < n - 1; i++){
